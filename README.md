@@ -24,7 +24,7 @@ A questo punto il menù può continuare ed alla fine si mostra il contenuto dell
 # Cosa c'è dietro
 
 Il sistema è un sistema vecchio stampo che verifica che l'input della pagina sia intero, e se non lo è non lo parsa.
-Il passo successivo, per avere gli input tramite stringa è usare gli apici singoli per evitare che la stringa venga parsata, ed usare una sostituzione di stringa parsando tutto l'input non utlizzando mysql_escape_string, ma sostituendo l'apice singolo interno alla stringa con &amp;amp;, e se si vuole bloccare lo scripting sostituire anche < con &amp;lt;  &mp;gt;.
+Il passo successivo, per avere gli input tramite stringa è usare gli apici singoli per evitare che la stringa venga parsata, ed usare una sostituzione di stringa parsando tutto l'input non utlizzando mysql_escape_string, ma sostituendo l'apice singolo interno alla stringa con &amp;amp;, e se si vuole bloccare lo scripting sostituire anche < con &amp;lt;  &amp;gt;.
 
 3 sosistutuzioni per avere il codice a prova di bomba, così solo chi ha accesso al server lo può manomettere.
 
