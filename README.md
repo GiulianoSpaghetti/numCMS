@@ -21,6 +21,15 @@ A questo punto il menù può continuare ed alla fine si mostra il contenuto dell
 
 <img width="768" alt="2022-09-08 (3)" src="https://user-images.githubusercontent.com/49764967/189151543-80533429-a9fd-43ce-8ff4-6f78fa79bc92.png">
 
+# Cosa c'è dietro
+
+Il sistema è un sistema vecchio stampo che verifica che l'input della pagina sia intero, e se non lo è non lo parsa.
+Il passo successivo, per avere gli input tramite stringa è usare gli apici singoli per evitare che la stringa venga parsata, ed usare una sostituzione di stringa parsando tutto l'input non utlizzando mysql_escape_string, ma sostituendo l'apice singolo interno alla stringa con &amp;, e se si vuole bloccare lo scripting sostituire anche < con &lt;  &gt;.
+
+3 sosistutuzioni per avere il codice a prova di bomba, così solo chi ha accesso al server lo può manomettere.
+
+User e Password non sono salvate in un file txt leggibile al pubblico, ma sono salvati in un file php che se letto non mostra niente a schermo, così come le pagine singole, per costruzione se aperte non fanno output.
+
 # Donazione
 
 
