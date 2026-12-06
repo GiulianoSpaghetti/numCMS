@@ -28,7 +28,7 @@ Il passo successivo, per avere gli input tramite stringa è usare gli apici sing
 
 3 sosistutuzioni per avere il codice a prova di bomba, così solo chi ha accesso al server lo può manomettere.
 
-User e Password non sono salvate in un file txt leggibile al pubblico, ma sono salvati in un file php che se letto non mostra niente a schermo, così come le pagine singole, per costruzione se aperte non fanno output.
+User e Password non devono essere salvate in un file txt leggibile al pubblico, ma sono salvate in un file php che se letto non mostra niente a schermo, così come le pagine singole, per costruzione se aperte non fanno output.
 
 # Donazione
 
